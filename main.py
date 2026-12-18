@@ -13,10 +13,10 @@ ENTRY = (
     "ExcuseO'Clock turns 'I'm running late' panic into a boss-safe "
     "message in three seconds. Set minutes late, pick a culprit "
     "— traffic, train, alarm, rogue cat — then tap once to copy a "
-    "polished excuse tuned to your boss. Strict-Boss Mode stays "
+    "polished excuse matched to your boss's mood. Strict-Boss Mode stays "
     "professional, Severity Dial scales from five minutes to meltdown, "
     "and History prevents repeats. Download free; arrive calm, "
-    "coffee in hand."
+    "coffee in hand, dignity intact."
 )
 
 
